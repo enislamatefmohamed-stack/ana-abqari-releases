@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2.0",
-  "apk": "https://drive.usercontent.google.com/download?id=1mW7TouDV-Ai5wKJSTBl3ACOHwGWoyKgL&export=download&confirm=t",
-  "notes": "الدروس بقت متطابقة بأسماء دروس كتاب الوزارة، واللي مش متأكدين منه بيروح «دروس تانية».",
-  "publishedAt": "2026-12-13T21:30:00+02:00"
+  "versionCode": 15,
+  "versionName": "2.3.0",
+  "apk": "https://drive.usercontent.google.com/download?id=1Bq_LxmBNcH3Fawk-iFjZEruSKpyAqnI6&export=download&confirm=t",
+  "notes": "تحميل الفيديوهات اللي مصدرها ملف مباشر (MP4) ومشاهدتها من غير نت، وتحسينات توزيع الدروس.",
+  "publishedAt": "2026-12-13T21:31:00+02:00"
 }
