@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.6.0",
-  "apk": "https://drive.usercontent.google.com/download?id=1hzFF53zYKCuMvkjA8lpgIPKW-sUtsVqU&export=download&confirm=t",
-  "notes": "إصلاح: المادة اللي ليها دروس جاهزة بتعرضها ومش بتروح على مسار يوتيوب خالص.",
-  "publishedAt": "2026-12-13T22:14:00+02:00"
+  "versionCode": 21,
+  "versionName": "2.7.0",
+  "apk": "https://drive.usercontent.google.com/download?id=1MNxCQZyeXUJlxgpMZXlndB4JzKpE0wc&export=download&confirm=t",
+  "notes": "الفيديو بيشتغل ستريم من درايف مباشرة، وزرار «اختبار الدرس» بقى في شاشة الدرس.",
+  "publishedAt": "2026-12-13T22:23:00+02:00"
 }
