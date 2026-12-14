@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1yTRFbYvDv5lXPuGyE0YeJSt1nZfT7wBx&export=download&confirm=t",
-  "size": 6709527,
-  "notes": "نسخة 1.0.0: شيل شريط التلوين تحت الكلام، فيديو درايف مباشر، رقم الإصدار على شاشة البداية، تخزين في فايرباز تحت حساب ولي الأمر."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1LVd9TU1AfjNjmHvm5vbugylglN207jjd&export=download&confirm=t",
+  "size": 6710335,
+  "notes": "نسخة 1.0.1: حماية بيانات الأطفال — ممنوع رفع قايمة فاضية فوق نسخة فيها أطفال، دمج بالـid، نسخة احتياطية محلية، ومزامنة تلقائية مع فايرباز."
 }
