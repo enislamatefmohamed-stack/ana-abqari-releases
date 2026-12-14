@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1yML_Kr_mvLcaeTM8l74ciffMmmu5yznF&export=download&confirm=t",
-  "apk": "https://drive.usercontent.google.com/download?id=1yML_Kr_mvLcaeTM8l74ciffMmmu5yznF&export=download&confirm=t",
-  "size": 8279476,
-  "notes": "نسخة 1.0.5: لمّ أي طفل موجود على الجهاز تحت أي حساب قديم ونقله لحساب المستخدم الحالي ورفعه على فايرباز، مع زرار وسجل مزامنة ظاهرين."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1EBvhGdv5dE4asRXW7ERkdWK64p-UXX4-&export=download&confirm=t",
+  "apk": "https://drive.usercontent.google.com/download?id=1EBvhGdv5dE4asRXW7ERkdWK64p-UXX4-&export=download&confirm=t",
+  "size": 8282032,
+  "notes": "نسخة 1.0.6: ترحيل أطفال المخازن القديمة بموافقة ولي الأمر — شاشة تأكيد بالأسماء والصفوف، كل مخزن لوحده، دمج بالـid بدون استبدال أي سجل، وسطر يوضح عدد المرتحّل ومصدره."
 }
