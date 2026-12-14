@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1LVd9TU1AfjNjmHvm5vbugylglN207jjd&export=download&confirm=t",
-  "size": 6710335,
-  "notes": "نسخة 1.0.1: حماية بيانات الأطفال — ممنوع رفع قايمة فاضية فوق نسخة فيها أطفال، دمج بالـid، نسخة احتياطية محلية، ومزامنة تلقائية مع فايرباز.",
-  "apk": "https://drive.usercontent.google.com/download?id=1LVd9TU1AfjNjmHvm5vbugylglN207jjd&export=download&confirm=t"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1puSXrWFAtMnAKRpSQMHIRiMf48AI9UTT&export=download&confirm=t",
+  "apk": "https://drive.usercontent.google.com/download?id=1puSXrWFAtMnAKRpSQMHIRiMf48AI9UTT&export=download&confirm=t",
+  "size": 8279036,
+  "notes": "نسخة 1.0.4: مزامنة فايرباز ظاهرة — زرار «ارفع على فايرباز» في لوحة الأب، سجل آخر مزامنة بنتيجتها، ورسالة صريحة لو مفيش تسجيل دخول."
 }
