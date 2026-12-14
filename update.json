@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1puSXrWFAtMnAKRpSQMHIRiMf48AI9UTT&export=download&confirm=t",
-  "apk": "https://drive.usercontent.google.com/download?id=1puSXrWFAtMnAKRpSQMHIRiMf48AI9UTT&export=download&confirm=t",
-  "size": 8279036,
-  "notes": "نسخة 1.0.4: مزامنة فايرباز ظاهرة — زرار «ارفع على فايرباز» في لوحة الأب، سجل آخر مزامنة بنتيجتها، ورسالة صريحة لو مفيش تسجيل دخول."
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1yML_Kr_mvLcaeTM8l74ciffMmmu5yznF&export=download&confirm=t",
+  "apk": "https://drive.usercontent.google.com/download?id=1yML_Kr_mvLcaeTM8l74ciffMmmu5yznF&export=download&confirm=t",
+  "size": 8279476,
+  "notes": "نسخة 1.0.5: لمّ أي طفل موجود على الجهاز تحت أي حساب قديم ونقله لحساب المستخدم الحالي ورفعه على فايرباز، مع زرار وسجل مزامنة ظاهرين."
 }
